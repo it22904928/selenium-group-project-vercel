@@ -1,0 +1,326 @@
+[
+  {
+    "tcId": "REG-001",
+    "description": "Successful Seeker registration using a generated email, configured profile details, agreement, and verification code.",
+    "data": [
+      {
+        "registerPassword": "Test@123",
+        "displayName": "Pi",
+        "registeringAs": "Seeker",
+        "bornCity": "Kurunegala",
+        "detailsBio": "hiii",
+        "profileImage": "src/main/java/com/ineedtofindsomeonefor/ui/images/piyumi-prof-pic.jpg",
+        "createAccountButton": "Create account",
+        "selectTermsCheckbox": true,
+        "clickAgreeButton": true,
+        "verificationEmail": "sanathkaushalya@gmail.com",
+        "verificationCode": "123456",
+        "verificationButton": "Verify and continue"
+      }
+    ]
+  },
+  {
+    "tcId": "REG-002",
+
+    "description": "Successful Both registration using a generated email, professional and location details, agreements, and verification code.",
+    "data": [
+      {
+        "bothRegisterPassword": "Test@123",
+        "bothDisplayName": "Pi",
+        "bothRole": "Both",
+        "bothExperiencedYears": "2",
+        "bothHourlyRate": "500",
+        "bothPrimaryWorkArea": "Colombo",
+        "bothPreferredArea": "Nugegoda",
+        "bothRateCurrency": "LKR",
+        "bothServiceRadius": "10",
+        "bothServiceLocationPin": true,
+        "bothUseMyLocation": true,
+        "bothClearPin": true,
+        "bothCity": "Kurunegala",
+        "bothCountry": "Sri Lanka",
+        "bothBio": "Hi All",
+        "profileImage": "src/main/java/com/ineedtofindsomeonefor/ui/images/piyumi-prof-pic2.jpg",
+        "bothCreateAccountButton": "Create account",
+        "selectTermsCheckbox": true,
+        "clickAgreeButton": true,
+        "verificationEmail": "sanathkaushalya@gmail.com",
+        "verificationCode": "123456",
+        "verificationButton": "Verify and continue"
+      }
+    ]
+  },
+  {
+    "tcId": "REG-003",
+    "description": "Seeker required-email validation; email is intentionally omitted while the other registration fields are populated.",
+    "data": [
+      {
+        "registerPassword": "Test@123",
+        "displayName": "Pi",
+        "registeringAs": "Seeker",
+        "bornCity": "Kurunegala",
+        "detailsBio": "hiii",
+        "createAccountButton": "Create account"
+      }
+    ]
+  },
+  {
+    "tcId": "REG-004",
+    "description": "Seeker required-password validation; password is intentionally omitted and email is generated at runtime.",
+    "data": [
+      {
+        "displayName": "Pi",
+        "registeringAs": "Seeker",
+        "bornCity": "Kurunegala",
+        "detailsBio": "hiii"
+      }
+    ]
+  },
+  {
+    "tcId": "REG-005",
+    "description": "Duplicate Seeker email validation using the configured previously registered address.",
+    "data": [
+      {
+        "registerEmail": "piyumick8789@gmail.com",
+        "registerPassword": "Test@123",
+        "displayName": "Pi",
+        "registeringAs": "Seeker",
+        "bornCity": "Kurunegala",
+        "detailsBio": "hiii",
+        "selectTermsCheckbox": true,
+        "clickAgreeButton": true
+      }
+    ]
+  },
+  {
+    "tcId": "REG-006",
+    "description": "Both-account required-email validation; email is intentionally omitted.",
+    "data": [
+      {
+        "bothRegisterPassword": "Test@123",
+        "bothDisplayName": "Pi",
+        "bothRole": "Both",
+        "bothCreateAccountButton": "Create account",
+        "selectTermsCheckbox": true,
+        "clickAgreeButton": true
+      }
+    ]
+  },
+  {
+    "tcId": "REG-007",
+    "description": "Both-account required-password validation; password is intentionally omitted and email is generated at runtime.",
+    "data": [
+      {
+        "bothRegisterEmail": "user@example.com",
+        "bothDisplayName": "Pi",
+        "bothRole": "Both",
+        "bothCreateAccountButton": "Create account"
+      }
+    ]
+  },
+  {
+    "tcId": "REG-008",
+    "description": "Duplicate Both-account email validation using the configured previously registered address.",
+    "data": [
+      {
+        "bothRegisterEmail": "piyumick8789@gmail.com",
+        "bothRegisterPassword": "Test@123",
+        "bothDisplayName": "Pi",
+        "bothRole": "Both",
+        "bothExperiencedYears": "2",
+        "bothHourlyRate": "500",
+        "bothPrimaryWorkArea": "Colombo",
+        "bothPreferredArea": "Nugegoda",
+        "bothRateCurrency": "LKR",
+        "bothServiceRadius": "10",
+        "bothServiceLocationPin": true,
+        "bothUseMyLocation": true,
+        "bothClearPin": true,
+        "bothCity": "Kurunegala",
+        "bothCountry": "Sri Lanka",
+        "bothBio": "Hi All",
+        "selectTermsCheckbox": true,
+        "clickAgreeButton": true
+      }
+    ]
+  },
+  {
+    "tcId": "REG-009",
+    "description": "Switch from Seeker to Both, fill the professional details, and complete registration.",
+    "data": [
+      {
+        "bothRegisterPassword": "Test@123",
+        "bothDisplayName": "Pi",
+        "bothRole": "Both",
+        "bothExperiencedYears": "2",
+        "bothHourlyRate": "500",
+        "bothPrimaryWorkArea": "Colombo",
+        "bothPreferredArea": "Nugegoda",
+        "bothRateCurrency": "LKR",
+        "bothServiceRadius": "10",
+        "bothServiceLocationPin": true,
+        "bothUseMyLocation": true,
+        "bothClearPin": true,
+        "bothCity": "Kurunegala",
+        "bothCountry": "Sri Lanka",
+        "bothBio": "Hi All",
+        "profileImage": "src/main/java/com/ineedtofindsomeonefor/ui/images/piyumi-prof-pic2.jpg",
+        "bothCreateAccountButton": "Create account",
+        "selectTermsCheckbox": true,
+        "clickAgreeButton": true,
+        "verificationCode": "123456",
+        "verificationButton": "Verify and continue"
+      }
+    ]
+  },
+  {
+    "tcId": "REG-010",
+    "description": "Switch from Both to Seeker, fill the Seeker details, and complete registration.",
+    "data": [
+      {
+        "registerPassword": "Test@123",
+        "displayName": "Pi",
+        "registeringAs": "Seeker",
+        "bornCity": "Kurunegala",
+        "detailsBio": "hiii",
+        "profileImage": "src/main/java/com/ineedtofindsomeonefor/ui/images/piyumi-prof-pic.jpg",
+        "createAccountButton": "Create account",
+        "selectTermsCheckbox": true,
+        "clickAgreeButton": true,
+        "verificationCode": "123456",
+        "verificationButton": "Verify and continue"
+      }
+    ]
+  },
+  {
+    "tcId": "REG-011",
+    "description": "Password length and composition validation cases for the Seeker registration test.",
+    "data": [
+      {
+        "passwordTestDescription": "7 characters, below minimum",
+        "registerPassword": "Abcde1!",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      },
+      {
+        "passwordTestDescription": "9 characters meeting all requirements",
+        "registerPassword": "Abcdefg1!",
+        "passwordExpectedValid": true
+      },
+      {
+        "passwordTestDescription": "missing uppercase letter",
+        "registerPassword": "abcdefg1!",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      },
+      {
+        "passwordTestDescription": "missing number",
+        "registerPassword": "Abcdefgh!",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      },
+      {
+        "passwordTestDescription": "missing special character",
+        "registerPassword": "Abcdefg12",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      },
+      {
+        "passwordTestDescription": "only special characters",
+        "registerPassword": "!@#$%^&*",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      },
+      {
+        "passwordTestDescription": "only numbers",
+        "registerPassword": "123456789",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      },
+      {
+        "passwordTestDescription": "only lowercase letters",
+        "registerPassword": "abcdefghi",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      }
+    ]
+  },
+  {
+    "tcId": "REG-012",
+    "description": "Password length and composition validation cases for the Both registration test.",
+    "data": [
+      {
+        "passwordTestDescription": "7 characters, below minimum",
+        "registerPassword": "Abcde1!",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      },
+      {
+        "passwordTestDescription": "9 characters meeting all requirements",
+        "registerPassword": "Abcdefg1!",
+        "passwordExpectedValid": true
+      },
+      {
+        "passwordTestDescription": "missing uppercase letter",
+        "registerPassword": "abcdefg1!",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      },
+      {
+        "passwordTestDescription": "missing number",
+        "registerPassword": "Abcdefgh!",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      },
+      {
+        "passwordTestDescription": "missing special character",
+        "registerPassword": "Abcdefg12",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      },
+      {
+        "passwordTestDescription": "only special characters",
+        "registerPassword": "!@#$%^&*",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      },
+      {
+        "passwordTestDescription": "only numbers",
+        "registerPassword": "123456789",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      },
+      {
+        "passwordTestDescription": "only lowercase letters",
+        "registerPassword": "abcdefghi",
+        "passwordExpectedValid": false,
+        "passwordExpectedMessage": "Password must be at least 8 characters and include 1 uppercase letter, 1 number, and 1 special character."
+      }
+    ]
+  },
+  {
+    "tcId": "Google-001",
+    "description": "Dummy app profile details for first-time registration completed through Google sign-in. Google account credentials are configured separately.",
+    "data": [
+      {
+        "role": "Seeker",
+        "displayName": "Google Test User",
+        "city": "Kurunegala",
+        "bio": "Test profile created through Google registration.",
+        "googleEmailProperty": "GOOGLE_FIRST_TIME_EMAIL",
+        "googlePasswordProperty": "GOOGLE_FIRST_TIME_PASSWORD"
+      }
+    ]
+  },
+  {
+    "tcId": "Google-002",
+    "description": "Google sign-in for a user with an existing app account. Credential values are supplied securely through JVM properties or environment variables.",
+    "data": [
+      {
+        "googleEmailProperty": "GOOGLE_EXISTING_EMAIL",
+        "googlePasswordProperty": "GOOGLE_EXISTING_PASSWORD"
+      }
+    ]
+  }
+
+]

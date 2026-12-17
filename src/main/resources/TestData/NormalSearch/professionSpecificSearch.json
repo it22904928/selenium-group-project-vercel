@@ -1,0 +1,73 @@
+[
+  {
+    "test_id": "TC-PROF-001",
+    "data": [
+      {
+        "subCategory": "Plumber"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-PROF-005",
+    "data": [
+      {
+        "mainCategory": "Education",
+        "subCategory": "Mathematics"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-PROF-006",
+    "data": [
+      {
+        "mainCategory": "Education",
+        "subCategory": "Mathematics"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-PROF-007",
+    "data": [
+      {
+        "mainCategory": "Education",
+        "subCategory": "Mathematics"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-PROF-008",
+    "data": [
+      {
+        "mainCategory": "Education",
+        "subCategory": "Not a real profession"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-PROF-009",
+    "data": [
+      {
+        "mainCategory": "Not a real category",
+        "subCategory": "Mathematics"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-PROF-010",
+    "data": [
+      {
+        "mainCategory": "Education",
+        "subCategory": "Mathematics"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-PROF-011",
+    "data": [
+      {
+        "mainCategory": "Education",
+        "subCategory": "Mathematics"
+      }
+    ]
+  }
+]

@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Projects/UCSC4/2026B3SeleniumUIGroupA">
+        <classes>
+            <class name="com.ineedtofindsomeonefor.test.ChatTest.ChatTest">
+                <methods>
+                    <include name="verifyChatsPageIsDisplayed"/>
+                    <include name="verifyChatsPageHeading"/>
+                    <include name="verifyConversationIsDisplayed"/>
+                    <include name="verifyConversationListIsNotEmpty"/>
+                    <include name="verifyConversationCanBeOpened"/>
+                    <include name="verifyChatsPageRoute"/>
+                    <include name="verifyUnknownConversationIsNotDisplayed"/>
+                    <include name="verifyConversationDetailRoute"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.authentication.SignInTest">
+                <methods>
+                    <include name="verifySignInUsingCorrectAuthorization"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.messagerequest.MessageRequestDismissalTest">
+                <methods>
+                    <include name="cancelClosesRequestForm"/>
+                    <include name="closeControlClosesRequestForm"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.messagerequest.MessageRequestTest">
+                <methods>
+                    <include name="sendsFriendshipRequestForApproval"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.messagerequest.MessageRequestValidationTest">
+                <methods>
+                    <include name="rejectsEmptyMessage"/>
+                    <include name="rejectsWhitespaceOnlyMessage"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.myconsole.IncomingRequestsTest">
+                <methods>
+                    <include name="verifyIncomingRequestsSectionDisplayed"/>
+                    <include name="verifyIncomingRequestsCountMatchesTableRows"/>
+                    <include name="verifyEmptyMessageDisplayedWhenThereAreNoIncomingRequests"/>
+                    <include name="verifyIncomingRequestCanBeApproved"/>
+                    <include name="verifyIncomingRequestCanBeRejected"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.myconsole.SentRequestsTest">
+                <methods>
+                    <include name="verifySentRequestsSectionDisplayed"/>
+                    <include name="verifySentRequestsCountMatchesTableRows"/>
+                    <include name="verifyEmptyMessageDisplayedWhenThereAreNoSentRequests"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.myprofile.MyProfileTest">
+                <methods>
+                    <include name="verifyUserCanUpdateProfileWithValidData"/>
+                    <include name="verifyEmailFieldCannotBeEdited"/>
+                    <include name="verifyUploadingValidProfilePicture"/>
+                    <include name="verifyOversizedProfilePictureIsRejected"/>
+                    <include name="verifyPdfProfilePictureIsRejected"/>
+                    <include name="verifyDisplayNameIsRequired"/>
+                    <include name="verifyInvalidCountryCodeIsRejected"/>
+                    <include name="verifyInvalidCityIsRejected"/>
+                    <include name="verifyBioCharacterLimitIsEnforced"/>
+                    <include name="verifyWorkAreasAreSavedAndPersist"/>
+                    <include name="verifySpecialtyCategoryAndSubcategorySelection"/>
+                    <include name="verifySpecialtyIsRequiredForProfessionalProfile"/>
+                    <include name="verifyTagAdditionUsingEnterCommaAndButton"/>
+                    <include name="verifyExperienceRejectsNonNumericAndNegativeValues"/>
+                    <include name="verifyHourlyRateAndCurrencyAreSaved"/>
+                    <include name="verifyServiceRadiusRejectsOutOfRangeValues"/>
+                    <include name="verifyServiceLocationPinPlacementAndDragging"/>
+                    <include name="verifyUseMyLocationSetsAndSavesServicePin"/>
+                    <include name="verifyClearPinRemovesMarkerAndCoordinates"/>
+                    <include name="verifyAddingAndSavingValidLastWorkEntry"/>
+                    <include name="verifyUserCannotAddMoreThanTwoLastWorks"/>
+                    <include name="verifyLastWorkTitleIsRequired"/>
+                    <include name="verifyLastWorkAllowsMaximumThreeImages"/>
+                    <include name="verifyRemovingLastWorkPersistsEmptySection"/>
+                    <include name="verifyAddingAndSavingPreferredWork"/>
+                    <include name="verifyUserCannotAddMoreThanTwoPreferredWorks"/>
+                    <include name="verifyPreferredWorkTitleIsRequired"/>
+                    <include name="verifyPreferredWorkAllowsMaximumThreeImages"/>
+                    <include name="verifyRemovingPreferredWorkPersistsEmptySection"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.normalsearch.AreaSpecificSearchTest">
+                <methods>
+                    <include name="verifyHomePageSearchForUnknownAreaDisplaysNoResultsMessage"/>
+                    <include name="verifySearchResultsCanBeFilteredByArea"/>
+                    <include name="verifyHomePageSearchReturnsResultsForArea"/>
+                    <include name="verifyAreaFilterIsAppliedToSearchUrl"/>
+                    <include name="verifyAreaFilterCanBeChanged"/>
+                    <include name="verifyAreaFilterCanBeCleared"/>
+                    <include name="verifyKandyCanBeUsedAsSearchArea"/>
+                    <include name="verifyAreaSearchDoesNotApplyProfessionFilter"/>
+                    <include name="verifySpecialCharacterSearchDisplaysNoResultsMessage"/>
+                    <include name="verifyHomePageAreaSearchCanBeSubmittedWithEnterKey"/>
+                    <include name="verifyHomePageAreaSearchIsCaseInsensitive"/>
+                    <include name="verifyProfileCanBeOpenedFromHomePageAreaSearch"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.normalsearch.FilterPanelSearchTest">
+                <methods>
+                    <include name="verifyFilterPanelControls"/>
+                    <include name="verifyMinimumRatingFilter"/>
+                    <include name="verifySearchRadiusFilter"/>
+                    <include name="verifySubCategorySelection"/>
+                    <include name="verifyLocationInput"/>
+                    <include name="verifyPreferredCurrencySelection"/>
+                    <include name="verifyZoomInButton"/>
+                    <include name="verifyZoomOutButton"/>
+                    <include name="verifyUseMyLocationButton"/>
+                    <include name="verifyClearPinButton"/>
+                    <include name="verifyFindFriendIntent"/>
+                    <include name="verifyStudyBuddyIntent"/>
+                    <include name="verifyCombinedFilterInputs"/>
+                    <include name="verifyNegativeSearchRadiusHtmlValidation"/>
+                    <include name="verifyNonNumericSearchRadiusHtmlInput"/>
+                    <include name="verifyNegativeMinimumRatingHtmlValidation"/>
+                    <include name="verifyMinimumRatingAboveRangeHtmlValidation"/>
+                    <include name="verifyNoMatchingProfessionals"/>
+                    <include name="verifyAutomaticProfessionalFiltering"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.normalsearch.ProfessionSpecificSearchTest">
+                <methods>
+                    <include name="verifyHomePageProfessionSearchDisplaysResults"/>
+                    <include name="verifyHomePagePopularSearchesOpenProfessionSearch"/>
+                    <include name="verifyHomePageProfessionSearchWithEnterKeyFindsMatchingProfession"/>
+                    <include name="verifyHomePageSearchForUnknownProfessionShowsNoResults"/>
+                    <include name="verifyProfessionFilterIsAppliedToSearchUrl"/>
+                    <include name="verifyMainCategorySelectionDoesNotApplyProfessionFilter"/>
+                    <include name="verifySelectedProfessionIdIsAppliedToSearchUrl"/>
+                    <include name="verifyUnknownProfessionCannotBeSelected"/>
+                    <include name="verifyUnknownMainCategoryCannotBeSelected"/>
+                    <include name="verifySelectingProfessionAgainDoesNotDuplicateUrlParameter"/>
+                    <include name="verifyMathTutorSearchDisplaysResults"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.profilecard.ProfileCardNavigationTest">
+                <methods>
+                    <include name="viewProfileNavigatesToSelectedProfile"/>
+                    <include name="messageButtonDoesNotNavigateToProfile"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.registration.GoogleSignInRegistrationTest">
+                <methods>
+                    <include name="firstTimeGoogleUserCanCreateAnAppAccount"/>
+                    <include name="existingGoogleAccountCanSignInFromRegistration"/>
+                    <include name="closingGooglePopupMidFlowKeepsRegistrationPageOpen"/>
+                </methods>
+            </class>
+            <class name="com.ineedtofindsomeonefor.test.registration.RegistrationSeekerBothTest">
+                <methods>
+                    <include name="verifyCreateAccountForSeekerEndToEndFlow"/>
+                    <include name="verifyCreateAccountForBothEndToEndFlow"/>
+                    <include name="validateSeekerEmailIsMandatory"/>
+                    <include name="validateSeekerPasswordIsMandatory"/>
+                    <include name="validateSeekerAccExistingEmail"/>
+                    <include name="validateBothAccEmailIsMandatory"/>
+                    <include name="validateBothAccPasswordIsMandatory"/>
+                    <include name="validateBothAccExistingEmail"/>
+                    <include name="changeRegistrationRoleFromSeekerToBothAndRegister"/>
+                    <include name="changeRegistrationRoleFromBothToSeekerAndRegister"/>
+                    <include name="validateSeekerPasswordLengthAndCompositionRules"/>
+                    <include name="validateBothPasswordLengthAndCompositionRules"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

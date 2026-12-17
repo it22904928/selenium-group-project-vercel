@@ -1,0 +1,427 @@
+[
+  {
+    "test_id": "TC_001",
+    "data": [
+      {
+        "role": "seeker",
+        "displayName": "Fahad Azeez",
+        "profileImage": "src/main/java/com/ineedtofindsomeonefor/ui/images/fahad.jpg",
+        "gender": "male",
+        "countryCode": "LK",
+        "city": "Colombo",
+        "bio": "Hello World",
+        "profileUpdateMessage": "Profile updated."
+      }
+    ]
+  },
+  {
+    "test_id": "TC_002",
+    "data": [
+      {
+        "role": "seeker",
+        "emailEditAttempt": "changed.email@example.com"
+      }
+    ]
+  },
+  {
+    "test_id": "TC_003",
+    "data": [
+      {
+        "role": "seeker",
+        "profileImage": "src/main/java/com/ineedtofindsomeonefor/ui/images/image02.jpeg",
+        "profileUpdateMessage": "Profile picture updated."
+      }
+    ]
+  },
+  {
+    "test_id": "TC_004",
+    "data": [
+      {
+        "role": "seeker",
+        "profileImage": "src/main/java/com/ineedtofindsomeonefor/ui/images/large.jpg",
+        "generateOversizedImage": true,
+        "profileImageSizeErrorPattern": "(?i)(too\\s+large|exceed|size.*limit|limit.*size|max(?:imum)?.*size|size.*max(?:imum)?|3\\s*m[b])"
+      }
+    ]
+  },
+  {
+    "test_id": "TC_005",
+    "data": [
+      {
+        "role": "seeker",
+        "profileImage": "src/main/java/com/ineedtofindsomeonefor/ui/images/pdf.pdf",
+        "profileImageFormatErrorMessage": "Could not load image",
+        "profileImageCropZoom": 1.25
+      }
+    ]
+  },
+  {
+    "test_id": "TC_006",
+    "data": [
+      {
+        "role": "seeker",
+        "displayNameValidationMessage": "Please fill out this field.",
+        "stepDelayMs": 2000
+      }
+    ]
+  },
+  {
+    "test_id": "TC_007",
+    "data": [
+      {
+        "role": "seeker",
+        "countryCode": "ABCD",
+        "countryCodeErrorPattern": "(?is)(?=.*country)(?=.*(?:invalid|format|length|characters|letters|alpha|2|two)).*",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 2000
+      }
+    ]
+  },
+  {
+    "test_id": "TC_008",
+    "data": [
+      {
+        "role": "seeker",
+        "city": "15000",
+        "cityErrorPattern": "(?is)(?=.*\\bcity\\b)(?=.*(?:invalid|format|alphabet|letters|characters|numeric|number)).*",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 2000
+      }
+    ]
+  },
+  {
+    "test_id": "TC_009",
+    "data": [
+      {
+        "role": "seeker",
+        "bio": "Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length val Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length valid hbhbyeb  ebqdyyugyfg gedh bjhbe bhjdb hjbdhbqhjation. Automation bio length validation. Automation bio length val Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio gfgdfuewbfnjwn jeqnduebfl hbhjdb3hbhj3d hd 3jd3bd Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio gfgdfuewbfnjwn jeqnduebfl hbhjdb3hbhj3d hd 3jd3bd Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio gfgdfuewbfnjwn jeqnduebfl hbhjdb3hbhj3d hd 3jd3bd Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio gfgdfuewbfnjwn jeqnduebfl hbhjdb3hbhj3d hd 3jd3bd Automation bio length validation. Automation bio length validation. Automation bio length validation. Automation bio gfgdfuewbfnjwn jeqnduebfl hbhjdb3hbhj3d hd 3jd3bd  gdbeqybe bby  bjyb hbybb bjb bhbttv gvgv gghvh bh hjbuhkun trerctvbuy bhbnnnnn Automation",
+        "bioMaxLength": 2000,
+        "bioTestLength": 2001,
+        "bioLengthErrorPattern": "(?is)(?=.*(?:\\bbio\\b|characters?|text|length))(?=.*(?:limit|maximum|\\bmax\\b|too long|exceed|at most|shorten)).*",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 2000
+      }
+    ]
+  },
+  {
+    "test_id": "TC_010",
+    "data": [
+      {
+        "role": "professional",
+        "primaryWorkArea": "Colombo 01",
+        "preferredSurroundingAreas": "Colombo Fort",
+        "specialtyCategory": "Education",
+        "specialtySubCategory": "Mathematics",
+        "serviceLocationName": "Matara",
+        "serviceLatitude": 5.9549,
+        "serviceLongitude": 80.5550,
+        "serviceLocationTolerance": 0.01,
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_011",
+    "data": [
+      {
+        "role": "professional",
+        "comparisonSpecialtyCategory": "Education",
+        "comparisonSpecialtySubCategory": "Mathematics",
+        "specialtyCategory": "IT & Digital",
+        "specialtySubCategory": "Web/App Development",
+        "serviceLocationName": "Matara",
+        "serviceLatitude": 5.9549,
+        "serviceLongitude": 80.5550,
+        "serviceLocationTolerance": 0.01,
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_012",
+    "data": [
+      {
+        "role": "professional",
+        "specialtyRequiredMessage": "Please add at least one specialty for professional role",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_013",
+    "data": [
+      {
+        "role": "professional",
+        "primaryWorkArea": "Colombo 05",
+        "preferredSurroundingAreas": "Nugegoda",
+        "specialtyCategory": "Design",
+        "specialtySubCategory": "UI/UX Design",
+        "tagUsingEnter": "react",
+        "tagUsingComma": "wordpress",
+        "tagUsingButton": "qa",
+        "serviceLocationName": "Galle",
+        "serviceLatitude": 6.0329,
+        "serviceLongitude": 80.2168,
+        "serviceLocationTolerance": 0.01,
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_014",
+    "data": [
+      {
+        "role": "professional",
+        "experienceInput": "abc",
+        "experienceErrorPattern": "(?is)(?=.*(?:experience|years?))(?=.*(?:invalid|number|numeric|positive|negative|greater|minimum|at least|0)).*",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      },
+      {
+        "role": "professional",
+        "experienceInput": "-2",
+        "experienceErrorPattern": "(?is)(?=.*(?:experience|years?))(?=.*(?:invalid|number|numeric|positive|negative|greater|minimum|at least|0)).*",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_015",
+    "data": [
+      {
+        "role": "professional",
+        "hourlyRate": "2500",
+        "rateCurrency": "LKR",
+        "specialtyCategory": "Education",
+        "specialtySubCategory": "Mathematics",
+        "serviceLocationName": "Matara",
+        "serviceLatitude": 5.9549,
+        "serviceLongitude": 80.5550,
+        "serviceLocationTolerance": 0.01,
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_016",
+    "data": [
+      {
+        "role": "professional",
+        "serviceRadiusInput": "0",
+        "serviceRadiusErrorPattern": "(?is)(?=.*(?:radius|distance))(?=.*(?:invalid|number|numeric|positive|range|minimum|maximum|between|greater|less|at least|at most|exceed|limit)).*",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      },
+      {
+        "role": "professional",
+        "serviceRadiusInput": "-5",
+        "serviceRadiusErrorPattern": "(?is)(?=.*(?:radius|distance))(?=.*(?:invalid|number|numeric|positive|range|minimum|maximum|between|greater|less|at least|at most|exceed|limit)).*",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      },
+      {
+        "role": "professional",
+        "serviceRadiusInput": "9999",
+        "serviceRadiusErrorPattern": "(?is)(?=.*(?:radius|distance))(?=.*(?:invalid|number|numeric|positive|range|minimum|maximum|between|greater|less|at least|at most|exceed|limit)).*",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_017",
+    "data": [
+      {
+        "role": "professional",
+        "mapClickOffsetX": 80,
+        "mapClickOffsetY": 40,
+        "mapDragOffsetX": 60,
+        "mapDragOffsetY": -35,
+        "specialtyCategory": "Education",
+        "specialtySubCategory": "Mathematics",
+        "serviceLocationTolerance": 0.002,
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_018",
+    "data": [
+      {
+        "role": "professional",
+        "geolocationTimeoutSeconds": 60,
+        "serviceLocationTolerance": 0.0001,
+        "mapCenterTolerancePixels": 5,
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_019",
+    "data": [
+      {
+        "role": "professional",
+        "mapClickOffsetX": 80,
+        "mapClickOffsetY": 40,
+        "serviceLocationTolerance": 0.002,
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_020",
+    "data": [
+      {
+        "role": "professional",
+        "workTitle": "Plumbing Renovation",
+        "workDescription": "Fixed pipes and tiles",
+        "workImage": "src/main/java/com/ineedtofindsomeonefor/ui/images/image02.jpeg",
+        "specialtyCategory": "Education",
+        "specialtySubCategory": "Mathematics",
+        "serviceLocationName": "Matara",
+        "serviceLatitude": 5.9549,
+        "serviceLongitude": 80.5550,
+        "serviceLocationTolerance": 0.01,
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_021",
+    "data": [
+      {
+        "role": "professional",
+        "workTitle": "Work limit verification",
+        "workDescription": "Saved work entry for checking the two-work maximum.",
+        "workImage": "src/main/java/com/ineedtofindsomeonefor/ui/images/image02.jpeg",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_022",
+    "data": [
+      {
+        "role": "professional",
+        "workTitle": "",
+        "workDescription": "Project details",
+        "workTitleErrorPattern": "(?is)(?=.*\\btitle\\b)(?=.*(?:required|mandatory|empty|blank|provide|enter|missing)).*",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_023",
+    "data": [
+      {
+        "role": "professional",
+        "workTitle": "Image upload limit check",
+        "workDescription": "Verify the maximum of three images per work.",
+        "specialtyCategory": "Education",
+        "specialtySubCategory": "Mathematics",
+        "serviceLocationName": "Matara",
+        "serviceLatitude": 5.9549,
+        "serviceLongitude": 80.5550,
+        "serviceLocationTolerance": 0.01,
+        "profileUpdateMessage": "Profile updated.",
+        "workImages": [
+          "src/main/java/com/ineedtofindsomeonefor/ui/images/work-limit-01.jpeg",
+          "src/main/java/com/ineedtofindsomeonefor/ui/images/work-limit-02.jpeg",
+          "src/main/java/com/ineedtofindsomeonefor/ui/images/work-limit-03.jpeg",
+          "src/main/java/com/ineedtofindsomeonefor/ui/images/work-limit-04.jpeg"
+        ],
+        "workImageLimitErrorPattern": "(?is)(?=.*(?:image|photo|picture))(?=.*(?:3|three))(?=.*(?:max|limit|only|up to|exceed|more than)).*",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_024",
+    "data": [
+      {
+        "role": "professional",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_025",
+    "data": [
+      {
+        "role": "professional",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500,
+        "workTitle": "Full Stack App Development",
+        "workDescription": "React + Node.js project",
+        "workImage": "src/main/java/com/ineedtofindsomeonefor/ui/images/image02.jpeg"
+      }
+    ]
+  },
+  {
+    "test_id": "TC_026",
+    "data": [
+      {
+        "role": "professional",
+        "workImage": "src/main/java/com/ineedtofindsomeonefor/ui/images/image02.jpeg",
+        "workTitle": "Preferred work",
+        "workDescription": "Saved preferred work for verifying the two-work limit.",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  },
+  {
+    "test_id": "TC_027",
+    "data": [
+      {
+        "role": "professional",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500,
+        "workTitle": "",
+        "workDescription": "Details only",
+        "workTitleErrorPattern": "(?is)(?=.*\\btitle\\b)(?=.*(?:required|mandatory|empty|blank|provide|enter|missing)).*"
+      }
+    ]
+  },
+  {
+    "test_id": "TC_028",
+    "data": [
+      {
+        "role": "professional",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500,
+        "workTitle": "Preferred image limit check",
+        "workDescription": "Verify the maximum of three images per preferred work.",
+        "workImages": [
+          "src/main/java/com/ineedtofindsomeonefor/ui/images/work-limit-01.jpeg",
+          "src/main/java/com/ineedtofindsomeonefor/ui/images/work-limit-02.jpeg",
+          "src/main/java/com/ineedtofindsomeonefor/ui/images/work-limit-03.jpeg",
+          "src/main/java/com/ineedtofindsomeonefor/ui/images/work-limit-04.jpeg"
+        ],
+        "workImageLimitErrorPattern": "(?is)(?=.*(?:image|photo|picture))(?=.*(?:3|three))(?=.*(?:max|limit|only|up to|exceed|more than)).*"
+      }
+    ]
+  },
+  {
+    "test_id": "TC_029",
+    "data": [
+      {
+        "role": "professional",
+        "profileUpdateMessage": "Profile updated.",
+        "stepDelayMs": 500
+      }
+    ]
+  }
+]

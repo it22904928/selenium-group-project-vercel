@@ -1,0 +1,136 @@
+[
+  {
+    "test_id": "FILTER_PANEL_SETUP",
+    "data": [
+      {
+        "searchUrl": "https://test.ineedtofindsomeonefor.com/search?q=Plumbing"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-002",
+    "data": [
+      {
+        "minRating": "4"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-003",
+    "data": [
+      {
+        "searchRadius": "9"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-004",
+    "data": [
+      {
+        "mainCategory": "Home & Office Services",
+        "subCategory": "Plumbing"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-005",
+    "data": [
+      {
+        "location": "Colombo"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-011",
+    "data": [
+      {
+        "searchUrl": "https://test.ineedtofindsomeonefor.com/search?q=Study%20Buddy"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-012",
+    "data": [
+      {
+        "searchUrl": "https://test.ineedtofindsomeonefor.com/search?q=Study%20Buddy"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-013",
+    "data": [
+      {
+        "minRating": "4",
+        "searchRadius": "9"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-014",
+    "data": [
+      {
+        "searchRadius": "-5"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-015",
+    "data": [
+      {
+        "searchRadius": "abc"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-016",
+    "data": [
+      {
+        "minRating": "-1"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-017",
+    "data": [
+      {
+        "minRating": "6"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-018",
+    "data": [
+      {
+        "mainCategory": "Home & Office Services",
+        "subCategory": "Plumbing",
+        "nextMainCategory": "Education"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-019",
+    "data": [
+      {
+        "location": "Batganvila"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-020",
+    "data": [
+      {
+        "location": "XYZUnknownCity98765"
+      }
+    ]
+  },
+  {
+    "test_id": "TCFP-021",
+    "data": [
+      {
+        "location": "Colombo",
+        "mainCategory": "Home & Office Services",
+        "subCategory": "Plumbing"
+      }
+    ]
+  }
+]

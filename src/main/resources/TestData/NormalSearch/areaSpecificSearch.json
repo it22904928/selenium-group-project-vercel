@@ -1,0 +1,98 @@
+[
+  {
+    "test_id": "TC-AREA-001",
+    "data": [
+      {
+        "location": "Batganvila"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-AREA-002",
+    "data": [
+      {
+        "location": "Colombo"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-AREA-003",
+    "data": [
+      {
+        "location": "Colombo"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-AREA-004",
+    "data": [
+      {
+        "location": "Kandy"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-AREA-005",
+    "data": [
+      {
+        "location": "Colombo"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-AREA-006",
+    "data": [
+      {
+        "location": "Kandy"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-AREA-007",
+    "data": [
+      {
+        "location": "Colombo"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-AREA-008",
+    "data": [
+      {
+        "location": "Batganvila"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-AREA-009",
+    "data": [
+      {
+        "location": "Colombo"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-AREA-010",
+    "data": [
+      {
+        "location": "Kandy"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-AREA-011",
+    "data": [
+      {
+        "location": "colombo"
+      }
+    ]
+  },
+  {
+    "test_id": "TC-AREA-012",
+    "data": [
+      {
+        "location": "Colombo"
+      }
+    ]
+  }
+]
